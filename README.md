@@ -34,15 +34,3 @@
 </p>
 
 ---
-
-## 🏆 Certifications  
-
-- Data Classification and Summarization Using IBM Granite – IBM  
-- RevoU Data Analytics Course – RevoU  
-- HackerRank SQL Advanced – HackerRank  
-- Beelingua English C-Level (CEFR C)  
-- Beelingua Japanese A-Level (CEFR A)
-
----
-
-✨ _Committed to continuous learning and creating innovative, data-powered technologies._
